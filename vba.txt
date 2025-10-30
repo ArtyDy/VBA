@@ -1,0 +1,135 @@
+Sub test()
+    Dim Der As Integer
+    Sheets("CONDITION UNIMANUELLE").Activate
+    
+    Derx = Range("A65536").End(xlUp).Row
+    Dery = Range("B65536").End(xlUp).Row
+    x = Range("A3:A" & Derx)
+    y = Range("B3:B" & Dery)
+    sdx = Application.WorksheetFunction.StDev_P(x)
+    sdy = Application.WorksheetFunction.StDev_P(y)
+    OI1 = sdx / sdy
+    
+    Derx = Range("C65536").End(xlUp).Row
+    Dery = Range("D65536").End(xlUp).Row
+    x = Range("C3:C" & Derx)
+    y = Range("D3:D" & Dery)
+    sdx = Application.WorksheetFunction.StDev_P(x)
+    sdy = Application.WorksheetFunction.StDev_P(y)
+    OI2 = sdx / sdy
+    
+    Derx = Range("E65536").End(xlUp).Row
+    Dery = Range("F65536").End(xlUp).Row
+    x = Range("E3:E" & Derx)
+    y = Range("F3:F" & Dery)
+    sdx = Application.WorksheetFunction.StDev_P(x)
+    sdy = Application.WorksheetFunction.StDev_P(y)
+    OI3 = sdx / sdy
+    
+    Derx = Range("G65536").End(xlUp).Row
+    Dery = Range("H65536").End(xlUp).Row
+    x = Range("G3:G" & Derx)
+    y = Range("H3:H" & Dery)
+    sdx = Application.WorksheetFunction.StDev_P(x)
+    sdy = Application.WorksheetFunction.StDev_P(y)
+    OI4 = sdx / sdy
+    
+    Derx = Range("I65536").End(xlUp).Row
+    Dery = Range("J65536").End(xlUp).Row
+    x = Range("I3:I" & Derx)
+    y = Range("J3:J" & Dery)
+    sdx = Application.WorksheetFunction.StDev_P(x)
+    sdy = Application.WorksheetFunction.StDev_P(y)
+    OI5 = sdx / sdy
+    
+    Derx = Range("K65536").End(xlUp).Row
+    Dery = Range("L65536").End(xlUp).Row
+    x = Range("K3:K" & Derx)
+    y = Range("L3:L" & Dery)
+    sdx = Application.WorksheetFunction.StDev_P(x)
+    sdy = Application.WorksheetFunction.StDev_P(y)
+    OI6 = sdx / sdy
+    
+    Derx = Range("M65536").End(xlUp).Row
+    Dery = Range("N65536").End(xlUp).Row
+    x = Range("M3:M" & Derx)
+    y = Range("N3:N" & Dery)
+    sdx = Application.WorksheetFunction.StDev_P(x)
+    sdy = Application.WorksheetFunction.StDev_P(y)
+    OI7 = sdx / sdy
+    
+    Derx = Range("O65536").End(xlUp).Row
+    Dery = Range("P65536").End(xlUp).Row
+    x = Range("O3:O" & Derx)
+    y = Range("P3:P" & Dery)
+    sdx = Application.WorksheetFunction.StDev_P(x)
+    sdy = Application.WorksheetFunction.StDev_P(y)
+    OI8 = sdx / sdy
+    
+    Derx = Range("Q65536").End(xlUp).Row
+    Dery = Range("R65536").End(xlUp).Row
+    x = Range("Q3:Q" & Derx)
+    y = Range("R3:R" & Dery)
+    sdx = Application.WorksheetFunction.StDev_P(x)
+    sdy = Application.WorksheetFunction.StDev_P(y)
+    OI9 = sdx / sdy
+    
+    Derx = Range("S65536").End(xlUp).Row
+    Dery = Range("T65536").End(xlUp).Row
+    x = Range("S3:S" & Derx)
+    y = Range("T3:T" & Dery)
+    sdx = Application.WorksheetFunction.StDev_P(x)
+    sdy = Application.WorksheetFunction.StDev_P(y)
+    OI10 = sdx / sdy
+    
+    Derx = Range("U65536").End(xlUp).Row
+    Dery = Range("V65536").End(xlUp).Row
+    x = Range("U3:U" & Derx)
+    y = Range("V3:V" & Dery)
+    sdx = Application.WorksheetFunction.StDev_P(x)
+    sdy = Application.WorksheetFunction.StDev_P(y)
+    OI11 = sdx / sdy
+    
+    Derx = Range("W65536").End(xlUp).Row
+    Dery = Range("X65536").End(xlUp).Row
+    x = Range("W3:W" & Derx)
+    y = Range("X3:X" & Dery)
+    sdx = Application.WorksheetFunction.StDev_P(x)
+    sdy = Application.WorksheetFunction.StDev_P(y)
+    OI12 = sdx / sdy
+    
+    
+    Sheets.Add(After:=Worksheets(Worksheets.Count)).Name = "RESULTATS"
+    Sheets("RESULTATS").Activate
+    Range("A1").Value = "Condition"
+    Range("B1").Value = "Essai"
+    Range("C1").Value = "OI"
+    Range("D1").Value = "DI"
+    Range("E1").Value = "Freq"
+    Range("F1").Value = "MLen"
+    Range("G1").Value = "MWidth"
+    
+    For ligne = 2 To 481
+    If ((ligne - 2) \ 12 + 1) Mod 4 = 0 Then
+        Range("A" & ligne).Value = 4
+    Else
+        Range("A" & ligne).Value = ((ligne - 2) \ 12 + 1) Mod 4
+    End If
+        
+    
+    
+    Range("B" & ligne).Value = ((ligne - 2)) Mod 12 + 1
+   
+
+    Next
+        
+    
+    
+    
+    '
+    ' test Macro
+    ' Test manip ellipses TP
+    '
+    
+    '
+End Sub
